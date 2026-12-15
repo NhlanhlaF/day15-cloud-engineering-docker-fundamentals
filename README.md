@@ -28,7 +28,7 @@ docker ps
 ![Docker information](./screenshots/02-Docker-Info-[2].png)
 # Download and manage docker images 
 - docke pull nginx:alpine 
-![Docker version](./screenshots/03-Dowmload-Nginx.png)
+![Docker version](./screenshots/03-Download-Nginx.png)
 - docker images
 ![Docker version](./screenshots/04-docker-images.png)
 - docker image inspect nginx:alpine
@@ -67,7 +67,7 @@ nginx:alpine
 - docker ps 
 ![Check web](./screenshots/16-Verify_Web_Server.png)
 - http://localhost:8081
-![Access Web Page](./screenshots/17-Access-web-server-=Page.png)
+![Access Web Page](./screenshots/17-Acccess-web-server-=Page.png)
 # Stop and Restart the Web
 - docker stop mzuca-production-web
 - docker ps 
