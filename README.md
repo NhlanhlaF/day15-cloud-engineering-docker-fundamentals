@@ -21,11 +21,9 @@ Developer -> Docker Image -> Container Registry -> Docker Host -> Running Contai
 ![Docker information](./screenshots/02-Docker-Info-[1].png)
 ![Docker information](./screenshots/02-Docker-Info-[2].png)
 - sudo system systemctl status docker 
-![Docker information](./screenshots/02-Docker-Info-[2].png)
-- sudo systemctl start docker 
-![Docker information](./screenshots/02-Docker-Info-[2].png)
-docker ps 
-![Docker information](./screenshots/02-Docker-Info-[2].png)
+![Docker Status](./screenshots/21-Docker-Status.png)
+- docker ps 
+![Check any Running containers](./screenshots/22-Docker-ps.png)
 # Download and manage docker images 
 - docke pull nginx:alpine 
 ![Docker version](./screenshots/03-Download-Nginx.png)
